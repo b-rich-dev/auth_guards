@@ -1,0 +1,18 @@
+<main>
+    <h2>User Dashboard (Child-Route mit AuthGuard)</h2>
+    <p>Diese Route ist geschützt durch den AuthGuard. Du siehst diese Seite nur, weil du eingeloggt bist.</p>
+    
+    @if (isAdmin()) {
+    <div class="admin-section">
+        <h3>⭐ Admin-Bereich</h3>
+        <p>Du hast Admin-Rechte!</p>
+    </div>
+    }
+    
+    <ul>
+        <li>Dein Profil</li>
+        <li>Einstellungen</li>
+        <li>Abos</li>
+    </ul>
+    <p><strong>Pfad:</strong> /user/dashboard</p>
+</main>

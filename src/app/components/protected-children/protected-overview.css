@@ -1,0 +1,43 @@
+.child-content {
+    background-color: rgba(40, 167, 69, 0.2);
+    border: 1px solid #28a745;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-top: 1rem;
+}
+
+.child-content h3 {
+    margin-top: 0;
+    color: #28a745;
+}
+
+.child-content ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.child-content li {
+    padding: 0.3rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.child-content li:before {
+    content: "◆";
+    position: absolute;
+    left: 0;
+    color: #28a745;
+}
+
+
+main{
+    min-height: calc(100vh - 228px);
+    background: linear-gradient(180deg, #09212A 0%,#103645 50%, #09212A 100%);
+    color:white
+}
+
+main{
+    min-height: calc(100vh - 228px);
+    background: linear-gradient(180deg, #09212A 0%,#103645 50%, #09212A 100%);
+    color:white
+}

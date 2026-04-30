@@ -1,0 +1,20 @@
+<main>
+    <h2>Protected Children (canActivateChild Guard)</h2>
+    <p>Diese Route hat Child-Routes, die durch <strong>canActivateChild</strong> Guard geschützt sind.</p>
+    
+    <div class="info-box">
+        <h3>ℹ️ Was ist canActivateChild?</h3>
+        <p>Der <code>canActivateChild</code> Guard prüft, ob man zu <strong>Child-Routes</strong> navigieren darf.</p>
+        <p>Er wird auf der Parent-Route angewendet und schützt alle direkten Child-Routes.</p>
+        <p><strong>Beispiel:</strong> Parent erlaubt Zugriff, aber alle Child-Routes erfordern Authentifizierung.</p>
+    </div>
+
+    <nav class="child-nav">
+        <a routerLink="/protected/overview" class="nav-link">→ Overview (Child-Route)</a>
+        <a routerLink="/protected/members" class="nav-link">→ Members (Child-Route)</a>
+    </nav>
+
+    <div class="outlet-container">
+        <router-outlet></router-outlet>
+    </div>
+</main>

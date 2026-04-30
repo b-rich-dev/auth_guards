@@ -1,0 +1,56 @@
+<main>
+    <h2>Unsaved Changes (CanDeactivate Guard)</h2>
+    <p>Diese Route ist durch <strong>CanDeactivate</strong> Guard geschützt.</p>
+    <p>Versuche, die Seite zu verlassen, nachdem du etwas geändert hast!</p>
+
+    <div class="info-box">
+        <h3>ℹ️ Was ist CanDeactivate?</h3>
+        <p>Der <code>CanDeactivate</code> Guard prüft, ob man eine Route verlassen darf.</p>
+        <p>Häufig wird er verwendet, um ungespeicherte Änderungen zu schützen.</p>
+        <p><strong>Beispiel:</strong> Der Guard fragt den Nutzer, ob er die Änderungen speichern möchte, bevor er die Seite verlässt.</p>
+    </div>
+
+    <form (ngSubmit)="onSave()" class="form-container">
+        <div class="form-group">
+            <label for="name">Name:</label>
+            <input
+                id="name"
+                type="text"
+                [(ngModel)]="formData().name"
+                (input)="onInputChange()"
+                name="name"
+                placeholder="Gib einen Namen ein"
+            />
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input
+                id="email"
+                type="email"
+                [(ngModel)]="formData().email"
+                (input)="onInputChange()"
+                name="email"
+                placeholder="Gib eine Email ein"
+            />
+        </div>
+
+        @if (hasChanges()) {
+        <div class="warning">
+            ⚠️ Du hast ungespeicherte Änderungen. Speichern oder zurück navigieren?
+        </div>
+        }
+
+        <button type="submit" class="btn-save" [disabled]="!hasChanges()">
+            💾 Speichern
+        </button>
+    </form>
+
+    <div class="nav-section">
+        <p>Versuche, zu einer anderen Route zu navigieren:</p>
+        <nav class="nav-links">
+            <a routerLink="/public" class="nav-link">→ Öffentliche Seite</a>
+            <a routerLink="/user" class="nav-link">→ User Bereich</a>
+        </nav>
+    </div>
+</main>

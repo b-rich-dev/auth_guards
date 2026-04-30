@@ -1,0 +1,43 @@
+.child-content {
+    background-color: rgba(40, 167, 69, 0.2);
+    border: 1px solid #28a745;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-top: 1rem;
+}
+
+.child-content h3 {
+    margin-top: 0;
+    color: #28a745;
+}
+
+.members-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.members-table th {
+    background-color: #28a745;
+    color: white;
+    padding: 0.75rem;
+    text-align: left;
+    font-weight: bold;
+}
+
+.members-table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.members-table tbody tr:hover {
+    background-color: rgba(40, 167, 69, 0.1);
+}
+
+
+main{
+    min-height: calc(100vh - 228px);
+    background: linear-gradient(180deg, #09212A 0%,#103645 50%, #09212A 100%);
+    color:white
+}
